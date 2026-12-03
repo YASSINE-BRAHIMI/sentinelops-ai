@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Kubernetes credentials and local configuration
+.kube/
+kubeconfig
+kubeconfig.yaml
+*.kubeconfig
