@@ -226,3 +226,8 @@ __marimo__/
 kubeconfig
 kubeconfig.yaml
 *.kubeconfig
+
+# Backup and private key files
+*.bak
+*.pem
+*.key
